@@ -1,0 +1,197 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6f9;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #2C3E50;
+    color: #fff;
+    padding: 20px;
+    height: 100vh;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #3498DB;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+    color: #007BFF;
+}
+
+/* Main Content Styles */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: row; /* Ensures sidebar and main content are side by side */
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: white; /* Added background color to main content */
+}
+
+.main-content h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.main-content p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Task Overview Section */
+.task-overview {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.task-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.task-card h3 {
+    font-size: 20px;
+    color: #3498DB;
+    margin-bottom: 15px;
+}
+
+.task-card p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: black;
+    line-height: 1.5;
+    flex-grow: 1;
+}
+/* Success Message Styles */
+.success {
+    background-color: #28a745; /* Green background */
+    color: white; /* White text */
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+    transition: opacity 0.3s ease;
+}
+
+.success:hover {
+    opacity: 0.9; /* Slight opacity change on hover for interaction */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .main-content {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .main-content h1 {
+        font-size: 24px;
+    }
+
+    .task-overview {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Light Theme */
+.light-theme {
+    background-color: white;
+    color: black;
+}
+
+.light-theme .main-content {
+    background-color: #fff;
+}
+
+.light-theme .main-content h1 {
+    color: black;
+}
+
+.light-theme .main-content p:not(.task-card p) {
+    color: black;
+}
+
+/* Dark Theme */
+.dark-theme {
+    background-color: #333;
+    color: white;
+}
+
+.dark-theme .main-content {
+    background-color: #444;
+}
+
+.dark-theme .main-content h1 {
+    color: white;
+}
+
+.dark-theme .main-content p:not(.task-card p) {
+    color: #ccc;
+}
+
+/* System Theme */
+.system-theme {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.system-theme .main-content {
+    background-color: #fff;
+}
+
+.system-theme .main-content h1 {
+    color: #333;
+}
+
+.system-theme .main-content p:not(.task-card p) {
+    color: #333;
+}
+

@@ -1,0 +1,98 @@
+/* Reset and base styles */
+body {
+   font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #2C3E50, #ECF0F1 ); /* Gradient background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+}
+
+/* Container */
+.auth-container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  max-width: 420px;
+  width: 100%;
+}
+
+/* Form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+
+}
+
+.auth-form h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color:#3498DB;
+  font-size: 24px;
+  
+}
+
+/* Inputs */
+.auth-form input,
+.auth-form select {
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Button */
+.auth-form .btn {
+ width: 100%;
+    padding: 12px;
+    background:  #3498DB; /* Blue button */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.auth-form .btn:hover {
+  background-color: #0f5bd4;
+}
+
+/* Links */
+.auth-form p {
+  margin-top: 20px;
+    font-size: 14px;
+    color: #666; /* Gray text */
+}
+
+.auth-form a {
+  color:  #3498DB; /* Blue link */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.auth-form a:hover {
+color:  #3498DB; /* Darker blue on hover */
+}
+
+/* Password Eye Icon */
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper i {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #444;
+  font-size: 18px;
+}

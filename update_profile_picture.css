@@ -1,0 +1,163 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6f9;
+  }
+  
+  .dashboard-container {
+    display: flex;
+    min-height: 100vh;
+  }
+  
+ /* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #2C3E50;
+    color: #fff;
+    padding: 20px;
+    height: 100vh;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #3498DB;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+    color: #007BFF;
+}
+
+
+  .main-content {
+    flex-grow: 1;
+    padding: 40px;
+    background: #fff;
+  }
+  
+  .main-content h1 {
+    font-size: 28px;
+    color: #2C3E50;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .main-content h1 i {
+    margin-right: 10px;
+    color: #00BCD4;
+  }
+/* Main Content */
+.main-content {
+    max-width: 600px; /* Maximum width for the form and content */
+    padding: 20px;
+    width: 100%;
+    margin-left: 270px; /* To make space for the sidebar */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Heading */
+h1 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Success and Error Messages */
+.success {
+    color: green;
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.error {
+    color: red;
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Current Profile Picture */
+.current-profile-picture {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.current-profile-picture h3 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.profile-img {
+    width: 150px; /* Set the width you want for the image */
+    height: 150px; /* Set the height to make it a square */
+    object-fit: cover; /* Ensures the image is cropped and fits the dimensions */
+    border-radius: 50%; /* Makes the image round */
+    border: 2px solid #3498DB; /* Optional: Adds a border around the profile picture */
+}
+
+/* Form Styles */
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+form label {
+    font-size: 16px;
+    color: #333;
+    display: block;
+    margin-bottom: 10px;
+}
+
+form input[type="file"] {
+    font-size: 16px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+form button {
+    background-color: #3498db;
+    color: white;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #2980b9;
+}

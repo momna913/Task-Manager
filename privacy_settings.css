@@ -1,0 +1,160 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    background: #fff;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 250px;
+    background: #2C3E50;
+    color: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h2 {
+    color: #00BCD4;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s;
+}
+
+.sidebar ul li a i {
+    margin-right: 10px;
+    min-width: 20px;
+}
+
+.sidebar ul li a:hover {
+    color: #00BCD4;
+}
+
+/* Main Content Styles */
+.main-content {
+    flex: 1;
+    padding: 30px;
+    background: #fff;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+    font-size: 30px;
+    font-weight: 600;
+    color: #3498DB;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    color: #7f8c8d;
+    margin-bottom: 30px;
+}
+
+/* Privacy Settings Options - Bubbles Effect */
+.privacy-options {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    padding: 12px 20px;
+    background-color: #f4f4f4;
+    border-radius: 30px;
+    border: 2px solid #ccc;
+    transition: background-color 0.3s, transform 0.3s;
+    cursor: pointer;
+    user-select: none;
+}
+
+.option:hover {
+    background-color: #ecf0f1;
+    transform: translateY(-5px);
+}
+
+.option input[type="radio"] {
+    margin-right: 15px;
+    width: 20px;
+    height: 20px;
+}
+
+.option label {
+    display: flex;
+    align-items: center;
+}
+
+.option label i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.option span {
+    color: #7f8c8d;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+/* Button Styles */
+.btn {
+    background-color: #00BCD4;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #3498DB;
+}
+/* Style for the success and error messages */
+.alert-message {
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.success {
+    background-color: #4CAF50; /* Green background for success */
+    color: white;
+}
+
+.error {
+    background-color: #f44336; /* Red background for error */
+    color: white;
+}

@@ -1,0 +1,114 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #2C3E50, #ECF0F1 ); /* Gradient background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+  }
+  
+  /* Auth Container */
+  .auth-container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Auth Form */
+  .auth-form h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color:  #3498DB; /* Blue heading */
+  }
+  
+  .auth-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+  }
+  
+  .auth-form input:focus {
+    border-color:  #3498DB;
+    outline: none;
+  }
+  
+  .auth-form .btn {
+    width: 100%;
+    padding: 12px;
+    background:  #3498DB; /* Blue button */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .auth-form .btn:hover {
+    background:#0056b3; /* Darker blue on hover */
+  }
+  
+  .auth-form p {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666; /* Gray text */
+  }
+  
+  .auth-form a {
+    color:  #3498DB; /* Blue link */
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .auth-form a:hover {
+    color:  #3498DB; /* Darker blue on hover */
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 480px) {
+    .auth-container {
+      padding: 20px;
+    }
+  
+    .auth-form h2 {
+      font-size: 20px;
+    }
+  
+    .auth-form input {
+      padding: 10px;
+      font-size: 14px;
+    }
+  
+    .auth-form .btn {
+      padding: 10px;
+      font-size: 14px;
+    }
+  
+    .auth-form p {
+      font-size: 12px;
+    }
+  }

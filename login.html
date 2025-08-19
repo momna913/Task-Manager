@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - Task Master</title>
+  <link rel="stylesheet" href="auth.css">
+
+  <!-- Font Awesome for eye icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<div class="auth-container">
+  <div class="auth-form">
+    <h2>Login</h2>
+    <form action="login.php" method="POST">
+      <input type="email" name="email" placeholder="Email" required>
+
+      <div class="password-wrapper">
+        <input type="password" id="login-password" name="password" placeholder="Password" required>
+        <i class="fa-solid fa-eye" id="toggle-login-password"></i>
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+    <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+    <p><a href="forgot.html">Forgot Password?</a></p>
+  </div>
+</div>
+
+<script>
+  const toggleLogin = document.getElementById('toggle-login-password');
+  const loginPassword = document.getElementById('login-password');
+
+  toggleLogin.addEventListener('click', () => {
+    const type = loginPassword.type === 'password' ? 'text' : 'password';
+    loginPassword.type = type;
+    toggleLogin.classList.toggle('fa-eye');
+    toggleLogin.classList.toggle('fa-eye-slash');
+  });
+</script>
+
+</body>
+</html>

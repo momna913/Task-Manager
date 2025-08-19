@@ -1,0 +1,109 @@
+/* General body and font */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f9fc;
+  color: #333;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Chat box container */
+#chat-box {
+  height: 350px;
+  overflow-y: auto;
+  border: 1px solid #d1d9e6;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: inset 0 1px 3px rgb(0 0 0 / 0.05);
+  margin-bottom: 15px;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #2c3e50;
+}
+
+/* Messages inside chat box */
+#chat-box .message {
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  background: #ecf0f1;
+  border-radius: 12px;
+  max-width: 75%;
+  word-wrap: break-word;
+}
+
+/* Different style for user's own messages */
+#chat-box .message.self {
+  background: #3498db;
+  color: white;
+  margin-left: auto;
+}
+
+/* Form container */
+#chat-form {
+  display: flex;
+  gap: 10px;
+}
+
+/* Message input field */
+#message-input {
+  flex-grow: 1;
+  padding: 12px 15px;
+  font-size: 16px;
+  border-radius: 25px;
+  border: 1px solid #ccd6f6;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+#message-input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 8px #3498dbaa;
+}
+
+/* Send button */
+#send-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#send-btn:hover {
+  background-color: #217dbb;
+}
+
+/* Scrollbar styling for chat box */
+#chat-box::-webkit-scrollbar {
+  width: 8px;
+}
+
+#chat-box::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 8px;
+}
+
+#chat-box::-webkit-scrollbar-thumb {
+  background: #bbb;
+  border-radius: 8px;
+}
+
+#chat-box::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up - Task Master</title>
+  <link rel="stylesheet" href="auth.css">
+
+  <!-- Font Awesome for eye icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<div class="auth-container">
+  <div class="auth-form">
+    <h2>Sign Up</h2>
+    <form action="signup.php" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+
+      <div class="password-wrapper">
+        <input type="password" id="signup-password" name="password" placeholder="Password" required>
+        <i class="fa-solid fa-eye" id="toggle-signup-password"></i>
+      </div>
+
+      <select name="role" required>
+        <option value="" disabled selected>Select Role</option>
+        <option value="Admin">Admin</option>
+        <option value="Team Leader">Team Leader</option>
+        <option value="Collaborator">Collaborator</option>
+      </select>
+
+      <button type="submit" class="btn">Sign Up</button>
+    </form>
+
+    <p>Already have an account? <a href="login.html">Login</a></p>
+  </div>
+</div>
+
+<script>
+  const toggleSignup = document.getElementById('toggle-signup-password');
+  const signupPassword = document.getElementById('signup-password');
+
+  toggleSignup.addEventListener('click', () => {
+    const type = signupPassword.type === 'password' ? 'text' : 'password';
+    signupPassword.type = type;
+    toggleSignup.classList.toggle('fa-eye');
+    toggleSignup.classList.toggle('fa-eye-slash');
+  });
+</script>
+
+</body>
+</html>
